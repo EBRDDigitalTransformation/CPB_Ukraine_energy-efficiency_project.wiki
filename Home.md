@@ -49,6 +49,4 @@ In terms of performing the project, the following results were achieved:
 
 GitHub repository: https://github.com/EBRDDigitalTransformation/CPB-Ukraine_energy-efficiency_project 
 
-Detailed case study: 
-
 Other websites: https://cpb.org.ua 
