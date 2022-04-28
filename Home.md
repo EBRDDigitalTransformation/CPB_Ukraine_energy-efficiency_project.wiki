@@ -6,7 +6,7 @@ Project name - COVID-19 emergency response and e-catalogues sustainability and e
 
 Location - Ukraine
 
-Beneficiary - Ministry for Development of Economy, Trade and Agriculture of Ukraine
+Beneficiary - [Ministry for Development of Economy, Trade and Agriculture of Ukraine](https://www.me.gov.ua)
 
 Project dates - April 2021 - April 2022
 
